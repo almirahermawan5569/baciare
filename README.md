@@ -1,0 +1,2 @@
+# baciare
+Firmware ottimizzata composita
